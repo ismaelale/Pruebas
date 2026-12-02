@@ -16,12 +16,15 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       type: 'mysql',
       host: '192.168.0.10',
       port: 3306,
-      username: 'alejandro',
-      password: 'allison1230',
+      username: 'root',
+      password: '12345',
       database: 'pruebas',
       entities: [User],
       synchronize: true,
-      autoLoadEntities: true
+      autoLoadEntities: true,
+      extra: {
+        allowPublicKeyRetrieval: true,
+      }
     }),
     LoginModule
   ],
