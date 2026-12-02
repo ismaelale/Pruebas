@@ -10,7 +10,7 @@ services:
       - "3000:3000"
     envionment:
       NODE_ENV: development
-      DB_HOST: mysql
+      DB_HOST: 192.168.0.10
       DB_PORT: 3306
       DB_USER: alejandro
       DB_PASSWORD: allison1230
